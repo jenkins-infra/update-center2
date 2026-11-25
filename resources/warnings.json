@@ -20568,5 +20568,148 @@
         "pattern": "(1|2[.]107|2[.]121|2[.]138|2[.]150|2[.]164|2[.]176|2[.]19|2[.]190|2[.]204|2[.]222|2[.]235|2[.]249|2[.]263|2[.]277|2[.]289|2[.]303|2[.]319|2[.]32|2[.]332|2[.]346|2[.]361|2[.]375|2[.]387|2[.]401|2[.]414|2[.]426|2[.]440|2[.]452|2[.]46|2[.]462|2[.]479|2[.]492|2[.]504|2[.]516|2[.]528|2[.]541|2[.]555|2[.]568|2[.]580[.]1|2[.]60|2[.]7|2[.]73|2[.]89)(|[.-].+)"
       }
     ]
+  },
+  {
+    "id": "SECURITY-3912",
+    "type": "plugin",
+    "name": "inflectra-spira-integration",
+    "message": "CSRF vulnerability and missing permission check",
+    "url": "https://www.jenkins.io/security/advisory/2026-11-25/#SECURITY-3912",
+    "versions": [
+      {
+        "lastVersion": "4.0.0",
+        "pattern": "([34])(|[.-].+)"
+      }
+    ]
+  },
+  {
+    "id": "SECURITY-4075",
+    "type": "plugin",
+    "name": "gradle",
+    "message": "XXE vulnerability",
+    "url": "https://www.jenkins.io/security/advisory/2026-11-25/#SECURITY-4075",
+    "versions": [
+      {
+        "lastVersion": "2.21.1282.v024680ce00a_b_",
+        "pattern": "(1|2[.]1[234589]|2[.]2[01])(|[.-].+)"
+      }
+    ]
+  },
+  {
+    "id": "SECURITY-4152",
+    "type": "plugin",
+    "name": "workflow-cps",
+    "message": "Sandbox bypass via interface field initializers",
+    "url": "https://www.jenkins.io/security/advisory/2026-11-25/#SECURITY-4152",
+    "versions": [
+      {
+        "lastVersion": "4403.v471713a_cea_19",
+        "pattern": "([12]|2633|264[0468]|265[69]|2660|268[0236789]|2692|270[56]|2710|272[59]|2746|2759|2784|280[1-3]|3520|3536|3565|358[13]|360[16]|361[168]|362[469]|363[57]|3641|365[139]|3668|3673|369[137]|3705|371[37]|372[268]|373[12]|374[04]|376[79]|377[34]|378[57]|379[13]|380[256]|381[27]|382[16]|383[257]|385[39]|3867|388[039]|3894|390[38]|3922|394[36]|3953|396[149]|3975|399[036]|400[02379]|401[148]|403[029]|404[356]|4050|4080|4106|4117|4146|415[01]|416[589]|417[357]|4183|420[49]|4218|4238|425[023456789]|426[1-3]|4275|4285|4303|4315|4331|434[89]|435[078]|436[02]|437[068]|438[03]|439[0135]|4400|4403[.]v471713a_cea_19)(|[.-].+)"
+      }
+    ]
+  },
+  {
+    "id": "SECURITY-4251",
+    "type": "plugin",
+    "name": "pipeline-dora-metrics",
+    "message": "Missing permission checks expose job data",
+    "url": "https://www.jenkins.io/security/advisory/2026-11-25/#SECURITY-4251",
+    "versions": [
+      {
+        "lastVersion": "40.vdfd2cb_f019d5",
+        "pattern": "(3[56]|40)(|[.-].+)"
+      }
+    ]
+  },
+  {
+    "id": "SECURITY-4278",
+    "type": "plugin",
+    "name": "script-security",
+    "message": "Sandbox bypass via partially qualified @Builder annotation name",
+    "url": "https://www.jenkins.io/security/advisory/2026-11-25/#SECURITY-4278",
+    "versions": [
+      {
+        "lastVersion": "1436.v1082791135e4",
+        "pattern": "(1|1118|1125|113[18]|114[056]|1158|117[25]|118[349]|1190|1209|1218|122[89]|1244|1251|126[459]|127[1345]|1281|1294|130[15]|131[03]|132[16]|133[56]|1341|135[48]|136[1256789]|137[38]|1385|1399|1402|141[25]|142[29]|1433|1436[.]v1082791135e4)(|[.-].+)"
+      }
+    ]
+  },
+  {
+    "id": "SECURITY-4284",
+    "type": "plugin",
+    "name": "nested-view",
+    "message": "CSRF vulnerability allows view creation",
+    "url": "https://www.jenkins.io/security/advisory/2026-11-25/#SECURITY-4284",
+    "versions": [
+      {
+        "lastVersion": "241.v178f0b_a_cd76a_",
+        "pattern": "(1|23[59]|241|263)(|[.-].+)"
+      }
+    ]
+  },
+  {
+    "id": "SECURITY-4285",
+    "type": "plugin",
+    "name": "performance",
+    "message": "Stored XSS vulnerability",
+    "url": "https://www.jenkins.io/security/advisory/2026-11-25/#SECURITY-4285",
+    "versions": [
+      {
+        "lastVersion": "1024.ve69e11844523",
+        "pattern": "([1-3]|100[137]|101[4578]|102[024]|91[68]|928|94[457]|95[17]|96[02]|97[02]|98[0468]|99[459])(|[.-].+)"
+      }
+    ]
+  },
+  {
+    "id": "SECURITY-4325",
+    "type": "plugin",
+    "name": "warnings-ng",
+    "message": "Arbitrary code execution vulnerability",
+    "url": "https://www.jenkins.io/security/advisory/2026-11-25/#SECURITY-4325",
+    "versions": [
+      {
+        "lastVersion": "13.10365.v85cd7a_c8110b_",
+        "pattern": "([1-9]|1[0-2]|13[.]10041|13[.]1008[3-7]|13[.]1009[167]|13[.]10153|13[.]10189|13[.]10192|13[.]10212|13[.]1022[13]|13[.]10233|13[.]1025[189]|13[.]1026[36]|13[.]10275|13[.]10289|13[.]10294|13[.]1030[05]|13[.]10333|13[.]10345|13[.]10357|13[.]10365[.]v85cd7a_c8110b_)(|[.-].+)"
+      }
+    ]
+  },
+  {
+    "id": "SECURITY-4342",
+    "type": "plugin",
+    "name": "subversion",
+    "message": "SSRF vulnerability",
+    "url": "https://www.jenkins.io/security/advisory/2026-11-25/#SECURITY-4342",
+    "versions": [
+      {
+        "lastVersion": "1327.vc36e0019a_653",
+        "pattern": "([12]|1256|126[1589]|127[58]|128[0137]|1292|1303|1327)(|[.-].+)"
+      }
+    ]
+  },
+  {
+    "id": "SECURITY-4429",
+    "type": "plugin",
+    "name": "configuration-as-code",
+    "message": "Arbitrary file read vulnerability",
+    "url": "https://www.jenkins.io/security/advisory/2026-11-25/#SECURITY-4429",
+    "versions": [
+      {
+        "lastVersion": "2147.v8a_8d38668c72",
+        "pattern": "(1|1346|141[34]|1429|146[246]|151[12]|1559|1569|161[236]|1625|164[67]|1670|1700|1714|173[78]|1746|175[246]|1763|1775|180[5-7]|1810|1836|1849|1850|1873|1887|1897|190[39]|1915|1929|1932|1947|195[038]|196[367]|1971|1985|199[58]|2006|203[167]|205[36]|206[159]|207[1247]|208[01289]|209[59]|210[0368]|211[14567]|2121|213[012345689]|2140[.]v00e72b_047734|214[13467])(|[.-].+)"
+      }
+    ]
+  },
+  {
+    "id": "SECURITY-4449",
+    "type": "plugin",
+    "name": "rich-text-publisher-plugin",
+    "message": "Stored XSS vulnerability",
+    "url": "https://www.jenkins.io/security/advisory/2026-11-25/#SECURITY-4449",
+    "versions": [
+      {
+        "lastVersion": "1.5",
+        "pattern": "(1[.][0-5])(|[.-].+)"
+      }
+    ]
   }
 ]
