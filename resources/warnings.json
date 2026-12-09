@@ -20711,5 +20711,239 @@
         "pattern": "(1[.][0-5])(|[.-].+)"
       }
     ]
+  },
+  {
+    "id": "SECURITY-3675",
+    "type": "plugin",
+    "name": "git",
+    "message": "Checkouts from the controller file system through parameterized URLs allowed",
+    "url": "https://www.jenkins.io/security/advisory/2026-12-09/#SECURITY-3675",
+    "versions": [
+      {
+        "lastVersion": "5.11.0",
+        "pattern": "([1-4]|5[.][0-9]|5[.]10|5[.]11[.]0)(|[.-].+)"
+      }
+    ]
+  },
+  {
+    "id": "SECURITY-3680",
+    "type": "plugin",
+    "name": "git",
+    "message": "Checkouts from the controller file system through SCM sources allowed",
+    "url": "https://www.jenkins.io/security/advisory/2026-12-09/#SECURITY-3680",
+    "versions": [
+      {
+        "lastVersion": "5.11.0",
+        "pattern": "([1-4]|5[.][0-9]|5[.]10|5[.]11[.]0)(|[.-].+)"
+      }
+    ]
+  },
+  {
+    "id": "SECURITY-3715",
+    "type": "plugin",
+    "name": "pipeline-input-step",
+    "message": "Missing permission check",
+    "url": "https://www.jenkins.io/security/advisory/2026-12-09/#SECURITY-3715",
+    "versions": [
+      {
+        "lastVersion": "568.v0c9db_2652741",
+        "pattern": "(2|427|44[6-9]|45[16]|46[68]|477|489|49[15]|508|51[357]|527|53[24]|540|551|56[08])(|[.-].+)"
+      }
+    ]
+  },
+  {
+    "id": "SECURITY-3807",
+    "type": "plugin",
+    "name": "git-client",
+    "message": "Exposure of credentials to Git LFS servers",
+    "url": "https://www.jenkins.io/security/advisory/2026-12-09/#SECURITY-3807",
+    "versions": [
+      {
+        "lastVersion": "6.7.1",
+        "pattern": "([1-5]|6[.][0-6]|6[.]7[.][01])(|[.-].+)"
+      }
+    ]
+  },
+  {
+    "id": "SECURITY-3809",
+    "type": "plugin",
+    "name": "config-file-provider",
+    "message": "Improper masking of credentials",
+    "url": "https://www.jenkins.io/security/advisory/2026-12-09/#SECURITY-3809",
+    "versions": [
+      {
+        "lastVersion": "1015.v4567853b_8df9",
+        "pattern": "([1-3]|100[26]|1013[.]v73c323e52b_1f|1015|938|95[1239]|968|97[38]|98[028]|994)(|[.-].+)"
+      }
+    ]
+  },
+  {
+    "id": "SECURITY-3817",
+    "type": "plugin",
+    "name": "email-ext",
+    "message": "Allowed domains restriction bypass vulnerability",
+    "url": "https://www.jenkins.io/security/advisory/2026-12-09/#SECURITY-3817",
+    "versions": [
+      {
+        "lastVersion": "2038.v7b_8817a_499d9",
+        "pattern": "(1806|1814|184[49]|185[15]|186[16]|1876|191[16]|192[25]|1933|2|2038[.]v7b_8817a_499d9)(|[.-].+)"
+      }
+    ]
+  },
+  {
+    "id": "SECURITY-3818",
+    "type": "plugin",
+    "name": "email-ext",
+    "message": "Insufficient validation of user email addresses",
+    "url": "https://www.jenkins.io/security/advisory/2026-12-09/#SECURITY-3818",
+    "versions": [
+      {
+        "lastVersion": "2038.v7b_8817a_499d9",
+        "pattern": "(1806|1814|184[49]|185[15]|186[16]|1876|191[16]|192[25]|1933|2|2038[.]v7b_8817a_499d9)(|[.-].+)"
+      }
+    ]
+  },
+  {
+    "id": "SECURITY-3819",
+    "type": "plugin",
+    "name": "email-ext",
+    "message": "Insufficient validation of watcher configuration",
+    "url": "https://www.jenkins.io/security/advisory/2026-12-09/#SECURITY-3819",
+    "versions": [
+      {
+        "lastVersion": "2038.v7b_8817a_499d9",
+        "pattern": "(1806|1814|184[49]|185[15]|186[16]|1876|191[16]|192[25]|1933|2|2038[.]v7b_8817a_499d9)(|[.-].+)"
+      }
+    ]
+  },
+  {
+    "id": "SECURITY-3876",
+    "type": "plugin",
+    "name": "github-branch-source",
+    "message": "Incorrect trust policy behavior for pull requests from forks",
+    "url": "https://www.jenkins.io/security/advisory/2026-12-09/#SECURITY-3876",
+    "versions": [
+      {
+        "lastVersion": "1988.v87ea_66346560",
+        "pattern": "([12]|1577|1583|159[89]|1602|1619|1628|1637|1656|1677|1687|169[4-6]|170[13]|172[58]|173[024]|174[018]|175[01258]|1767|177[12]|178[1579]|179[037]|180[379]|181[05]|182[24]|183[34]|184[48]|186[249]|1871|1906|191[017]|1925|193[46]|1967|198[38]|1986[.]v801e40614d00)(|[.-].+)"
+      }
+    ]
+  },
+  {
+    "id": "SECURITY-3906",
+    "type": "plugin",
+    "name": "mcp-server",
+    "message": "Missing permission check",
+    "url": "https://www.jenkins.io/security/advisory/2026-12-09/#SECURITY-3906",
+    "versions": [
+      {
+        "lastVersion": "0.196.vf1b_3e3eb_005a_",
+        "pattern": "(0[.]10[249]|0[.]11[69]|0[.]13[08]|0[.]14[89]|0[.]158|0[.]1[67]|0[.]16[6-8]|0[.]17[2478]|0[.]188|0[.]19[012346]|0[.]2[5-7]|0[.]3[3457]|0[.]4[16]|0[.]57|0[.]77|0[.]8[4689]|0[.]9[025])(|[.-].+)"
+      }
+    ]
+  },
+  {
+    "id": "SECURITY-3952",
+    "type": "plugin",
+    "name": "hp-application-automation-tools-plugin",
+    "message": "Missing permission checks",
+    "url": "https://www.jenkins.io/security/advisory/2026-12-09/#SECURITY-3952",
+    "versions": [
+      {
+        "lastVersion": "26.3",
+        "pattern": "([1-8]|2[3-5]|26[.][1-3])(|[.-].+)"
+      }
+    ]
+  },
+  {
+    "id": "SECURITY-3954",
+    "type": "plugin",
+    "name": "gitlab-branch-source",
+    "message": "Missing permission checks allow enumerating GitLab project paths",
+    "url": "https://www.jenkins.io/security/advisory/2026-12-09/#SECURITY-3954",
+    "versions": [
+      {
+        "lastVersion": "750.v73c84b_04428f",
+        "pattern": "(1|62[13589]|63[036]|64[02345679]|65[09]|66[034]|67[01279]|68[048]|69[12489]|70[2-4]|71[013458]|72[3-5]|73[2469]|74[03489]|750)(|[.-].+)"
+      }
+    ]
+  },
+  {
+    "id": "SECURITY-4062",
+    "type": "plugin",
+    "name": "oras-artifact-manager",
+    "message": "Lack of job isolation",
+    "url": "https://www.jenkins.io/security/advisory/2026-12-09/#SECURITY-4062",
+    "versions": [
+      {
+        "lastVersion": "15.vf6b_b_89da_9103",
+        "pattern": "(1[25]|6)(|[.-].+)"
+      }
+    ]
+  },
+  {
+    "id": "SECURITY-4063",
+    "type": "plugin",
+    "name": "oras-parameters",
+    "message": "Exposure of system-scoped credentials",
+    "url": "https://www.jenkins.io/security/advisory/2026-12-09/#SECURITY-4063",
+    "versions": [
+      {
+        "lastVersion": "50.v2e55a_84cdd0d",
+        "pattern": "(1[135]|2[37]|38|50|7)(|[.-].+)"
+      }
+    ]
+  },
+  {
+    "id": "SECURITY-4067",
+    "type": "plugin",
+    "name": "generic-webhook-trigger",
+    "message": "Denial of service vulnerability",
+    "url": "https://www.jenkins.io/security/advisory/2026-12-09/#SECURITY-4067",
+    "versions": [
+      {
+        "lastVersion": "2.4.3",
+        "pattern": "([01]|2[.][0-4])(|[.-].+)"
+      }
+    ]
+  },
+  {
+    "id": "SECURITY-4142",
+    "type": "plugin",
+    "name": "email-ext",
+    "message": "Incorrectly documented permission check",
+    "url": "https://www.jenkins.io/security/advisory/2026-12-09/#SECURITY-4142",
+    "versions": [
+      {
+        "lastVersion": "2038.v7b_8817a_499d9",
+        "pattern": "(1806|1814|184[49]|185[15]|186[16]|1876|191[16]|192[25]|1933|2|2038[.]v7b_8817a_499d9)(|[.-].+)"
+      }
+    ]
+  },
+  {
+    "id": "SECURITY-4149",
+    "type": "plugin",
+    "name": "email-ext",
+    "message": "Missing permission check allows reading workspace files",
+    "url": "https://www.jenkins.io/security/advisory/2026-12-09/#SECURITY-4149",
+    "versions": [
+      {
+        "lastVersion": "2038.v7b_8817a_499d9",
+        "pattern": "(1806|1814|184[49]|185[15]|186[16]|1876|191[16]|192[25]|1933|2|2038[.]v7b_8817a_499d9)(|[.-].+)"
+      }
+    ]
+  },
+  {
+    "id": "SECURITY-4266",
+    "type": "plugin",
+    "name": "git-client",
+    "message": "OS command injection vulnerability",
+    "url": "https://www.jenkins.io/security/advisory/2026-12-09/#SECURITY-4266",
+    "versions": [
+      {
+        "lastVersion": "6.7.1",
+        "pattern": "([1-5]|6[.][0-6]|6[.]7[.][01])(|[.-].+)"
+      }
+    ]
   }
 ]
