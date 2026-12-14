@@ -19854,8 +19854,8 @@
     "url": "https://www.jenkins.io/security/advisory/2026-08-05/#SECURITY-3750",
     "versions": [
       {
-        "lastVersion": "1.15",
-        "pattern": ".*"
+        "lastVersion": "118.v25d6ca_98b_e73",
+        "pattern": "(1|118)(|[.-].+)"
       }
     ]
   },
